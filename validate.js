@@ -32,4 +32,10 @@ function validateForm(){
 			return false;
 		}
 	}
+	<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    var myModal = new bootstrap.Modal(document.getElementById('promoModal'));
+    myModal.show();
+  });
+</script>
 }
